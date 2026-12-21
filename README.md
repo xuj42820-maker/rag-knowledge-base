@@ -1,6 +1,16 @@
 # RAG Knowledge Base Chat System
 
+![Python](https://img.shields.io/badge/Python-3.12-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-15-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-19-61DAFB?style=flat-square&logo=react&logoColor=black)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-Vector%20Store-7C3AED?style=flat-square)
+![Docker](https://img.shields.io/badge/Docker%20Compose-Deployment-2496ED?style=flat-square&logo=docker&logoColor=white)
+![License: MIT](https://img.shields.io/badge/License-MIT-green?style=flat-square)
+
 Enterprise-grade AI chat system with Retrieval-Augmented Generation (RAG).
+
+> **中文简介**：企业级 RAG 知识库问答系统——上传文档（PDF/DOCX/Excel 等）自动分块、向量化入库，问答时混合检索 + 重排召回相关片段注入 Prompt，流式输出带引用来源的回答。支持多知识库、多模型（OpenAI/DeepSeek/Qwen 等）、JWT 权限与全套 Web 管理界面，Docker Compose 一键部署。
 
 ## Architecture
 
